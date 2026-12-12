@@ -100,9 +100,11 @@ ul,ol{margin:0;padding:0;list-style:none}
   content:"";position:absolute;right:-140px;top:-90px;width:420px;height:420px;border:2px solid rgba(255,197,49,.22);border-radius:50%;
 }
 .hero::after{ /* lane lines */
-  content:"";position:absolute;left:-10%;bottom:-40px;width:120%;height:120px;
-  background:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 2px,transparent 2px 28px);
+  content:"";position:absolute;left:-10%;bottom:-24px;width:120%;height:170px;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 28px);
   transform:skewY(-4deg);
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 55%);
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 55%);
 }
 .chip{display:inline-block;padding:7px 12px;border:1px solid rgba(255,197,49,.55);border-radius:100px;color:var(--yellow);font-size:13px;font-weight:700;line-height:1.4;margin-bottom:16px}
 .hero h1{font-size:clamp(30px,8.2vw,50px);font-weight:900;color:var(--white)}
