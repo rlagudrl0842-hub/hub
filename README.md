@@ -2,10 +2,11 @@
 
 AI 쓰는 법과 생활비 아끼는 법을 짧게 정리해 무료 PDF로 배포하는 1페이지 허브입니다.
 
-- `index.html` — 허브 페이지 (GitHub Pages)
-- `files/` — 무료 자료 PDF 6종 (A4 2쪽)
-- `tools/` — PDF 생성·검수 스크립트
+- 사이트: https://rlagudrl0842-hub.github.io/hub/
+- `index.html` — 허브 페이지 (GitHub Pages, main / root)
+- `01~06-*.pdf` — 무료 자료 PDF 6종 (A4 2쪽)
 
 자료는 계속 추가되며, 새 자료는 페이지의 6종 목록에 더해집니다.
 
 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+
