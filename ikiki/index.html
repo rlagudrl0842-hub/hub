@@ -150,7 +150,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .ico.b{background:#FDEBC8;color:var(--yellow-deep)}
 .ico.c{background:#FBE3CF;color:var(--orange)}
 .ico.d{background:#DCE7F2;color:#1B5C8A}
-.card .tag{align-self:center;margin-left:auto;font-size:12px;font-weight:800;padding:5px 10px;border-radius:100px;line-height:1.3;white-space:nowrap}
+.tag{display:inline-block;align-self:center;margin-left:auto;font-size:12px;font-weight:800;padding:5px 10px;border-radius:100px;line-height:1.3;white-space:nowrap}
 .tag.open{background:var(--yellow);color:var(--navy)}
 .tag.recruit{background:var(--green);color:#fff}
 .tag.always{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
@@ -183,8 +183,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .mapcard{background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);overflow:hidden}
 .mapframe{position:relative;display:block;background:#E7E2D4;height:250px;overflow:hidden}
 .mapframe img{width:100%;height:100%;object-fit:cover;object-position:52% 46%;display:block}
-.mapchip{position:absolute;left:12px;top:12px;background:rgba(11,27,43,.94);color:var(--cream);font-size:12.5px;font-weight:800;padding:8px 12px;border-radius:100px;line-height:1.2;box-shadow:0 2px 10px rgba(0,0,0,.18)}
-.credit{position:absolute;right:6px;bottom:5px;font-size:10.5px;color:#3B4652;background:rgba(251,245,231,.85);padding:2px 6px;border-radius:2px;font-weight:600}
+.credit{position:absolute;right:4px;bottom:4px;font-size:9.5px;color:#3B4652;background:rgba(251,245,231,.82);padding:1px 5px;border-radius:2px;font-weight:600;letter-spacing:0}
 .mapinfo{padding:20px}
 .addr{font-size:15px;line-height:1.6;color:#22313F}
 .addr b{display:block;font-size:17px;color:var(--navy);margin-bottom:3px}
@@ -387,7 +386,7 @@ ul,ol{margin:0;padding:0;list-style:none}
           </div>
           <h3>300명 단체 레크리에이션</h3>
           <p class="who">폰으로 함께하는 단체 게임</p>
-          <p class="desc">한자리에 모인 200~300명이 각자 폰으로 참여하는 퀴즈·게임 레크리에이션. 운동장·강당 어디서든 진행합니다.</p>
+          <p class="desc">한자리에 모인 단체가 각자 폰으로 참여하는 퀴즈·게임 레크리에이션. 300명 규모까지 운동장·강당 어디서든 진행합니다.</p>
           <ul class="chips">
             <li><span>팀 대항 게임</span></li><li><span>실시간 순위</span></li><li><span>태권도장·지역 행사</span></li>
           </ul>
@@ -452,8 +451,7 @@ ul,ol{margin:0;padding:0;list-style:none}
       <div class="mapcard">
         <a class="mapframe" href="https://map.naver.com/p/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%A0%9C%EC%B2%9C%EC%8B%9C%20%EC%9D%98%EB%B3%91%EB%8C%80%EB%A1%9C26%EB%82%98%EA%B8%B8%201" target="_blank" rel="noopener" aria-label="아이키키 유소년 놀이센터 위치를 네이버지도로 열기">
           <img src="map.webp" width="1520" height="640" loading="lazy" alt="제천시 의병대로26나길 1 (동현동 237) 일대 지도. 표시된 지점이 아이키키 유소년 놀이센터입니다.">
-          <span class="mapchip">아이키키 유소년 놀이센터 · 3층</span>
-          <span class="credit">지도 © OpenStreetMap</span>
+          <span class="credit">© OpenStreetMap contributors</span>
         </a>
         <div class="mapinfo">
           <p class="addr">
@@ -538,7 +536,7 @@ ul,ol{margin:0;padding:0;list-style:none}
           </a>
         </div>
         <p>제천 아이키키 · 아이키키 유소년 놀이센터<br>
-        충청북도 제천시 의병대로26나길 1 3층 · 010-5158-0277<br>
+        충청북도 제천시 의병대로26나길 1, 3층 · 010-5158-0277<br>
         활동 지역: 제천 · 충주 · 단양 · 평창 · 정선 · 영월</p>
       </div>
     </div>
